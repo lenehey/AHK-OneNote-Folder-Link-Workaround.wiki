@@ -1,0 +1,21 @@
+# Welcome to the AHK-OneNote-Folder-Link-Workaround wiki!
+
+OneNote was recently updated to block links to local folders on your own computer, even if they are "trusted" locations such as OneDrive folders.
+
+A workaround that I am using involves the Local Explorer browser extension to Chromium-based browsers.  Using the helper program (a .exe installer) you can create web-like URI strings like "localexplorer:C:\Windows" and OneNote will treat it like a web link and not block it, but the helper program will open the folder.  It works for files as well.
+
+## The Fix:  Use Local Explorer Helper
+
+Here are the steps:
+
+1. Download and install the helper program for Local Explorer.  The link to the helper program [[http://goo.gl/trX9bB](http://goo.gl/trX9bB)] is in the description for the Local Explorer browser extension.  I am copying it here.  It goes to a Google repository, so you might think it is sketchy.  If you're concerned access the link from the [Google Chrome Web Store](https://chromewebstore.google.com/detail/local-explorer-open-file/eokekhgpaakbkfkmjjcbffibkencdfkl) instead.  
+
+2. Prepend "localexplorer:" to your path in the link inside OneNote (or other programs).  OneNote will treat it like a web URL, and the Local Explorer helper will redirect the URL to the local file system.
+
+## Make using the Local Explorer Helper easier!
+
+To make link conversions easy, I created the AutoHotKey script (v. 2) uploaded to this repository.
+
+With AutoHotKey, you select a link to a folder, then press Alt+Shift+L and then paste the link into OneNote.  All it does is place "localexplorer:" in front of your link text.  It works for differently-formatted links, as well.  With this too, every time you see a link that doesn't work, edit the link, select the link, then press Alt+shift+L then Alt+V.  Then the link is fixed and you can continue working as before.
+
+
