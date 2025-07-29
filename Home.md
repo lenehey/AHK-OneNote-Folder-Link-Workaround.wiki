@@ -14,7 +14,7 @@ Here are the steps:
 
 ## Make using the Local Explorer Helper easier!
 
-To make link conversions easy, I created the AutoHotKey script (v. 2) uploaded to this repository.
+To make link conversions easy, I created the AutoHotKey script (v. 2) uploaded to **this repository**.
 
 With AutoHotKey, you select a link to a folder, then press Alt+Shift+L and then paste the link into OneNote.  All it does is place "localexplorer:" in front of your link text.  It works for differently-formatted links, as well.  With this tool, every time you see a link that doesn't work, edit the link, select the link (it should be already selected when you open the edit dialog) then press Alt+shift+L then Alt+V.  Then the link is fixed and you can continue working as before.
 
