@@ -4,7 +4,7 @@
 
 I am leaving this up here for the time being in case it is helpful in use cases other than OneNote.  
 
-For a couple of months in the Summer of 2025, OneNote was updated to **block links** to local folders on your own computer, even if they are "trusted" locations such as OneDrive folders.
+For a couple of months in the summer of 2025, OneNote was updated to **block links** to local folders on your own computer, even if they are "trusted" locations such as OneDrive folders.
 
 This wiki (1) proposes a workaround using a custom protocol handler (Local Explorer) and (2) provides an AutoHotKey script for converting links to work with the custom protocol.
 
