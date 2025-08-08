@@ -18,7 +18,7 @@ The Local Explorer browser extension to Chromium-based browsers requires a helpe
 
 2. Prepend `localexplorer:` to your path in the link inside OneNote (or other programs).  OneNote will treat it like a web URL, and the Local Explorer helper will redirect the URL to the local file system.
 
-## Make using the Local Explorer Helper easier!
+## AutoHotKey Script for Easy Link Conversions
 
 To make link conversions easy, I created the AutoHotKey script (v. 2) uploaded to **this repository**.
 
